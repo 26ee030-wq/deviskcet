@@ -1,0 +1,120 @@
+/* EX2: shadows, rounded borders, multiple (layered) backgrounds
+   EX3: CSS grid layout */
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1d2b64, #f8cdda);
+  background-attachment: fixed;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.hero {
+  color: #fff;
+  padding: 36px 16px;
+  text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.5);
+}
+
+.section-title {
+  color: #fff;
+  font-weight: 700;
+  text-shadow: 1px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+/* ---------- Menu board grid ---------- */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.category-card {
+  border-radius: 20px;
+  padding: 16px;
+  color: #fff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 260px;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Layered backgrounds: dark gradient over food photo over SVG fallback.
+   If img/*.jpg is missing, the SVG layer still shows. */
+.cat-breakfast {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("../img/breakfast.jpg"),
+    url("../img/breakfast.svg");
+}
+.cat-lunch {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("../img/lunch.jpg"),
+    url("../img/lunch.svg");
+}
+.cat-dinner {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("../img/dinner.jpg"),
+    url("../img/dinner.svg");
+}
+
+.category-head h3 {
+  margin: 0;
+  text-shadow: 2px 2px 6px #000;
+}
+.category-head small { opacity: 0.85; }
+
+.food-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  border-radius: 16px;                 /* rounded food-item borders */
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(2px);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.food-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+.food-item.sold-out { opacity: 0.55; filter: grayscale(0.8); }
+.food-item .price { color: #ffd54f; font-weight: 700; }
+.item-actions { display: flex; flex-direction: column; gap: 4px; }
+
+/* ---------- Specials (grid again) ---------- */
+.specials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+.special-card {
+  background: #fff;
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.35);
+  border-left: 8px solid #ff9800;
+}
+
+/* ---------- Forms ---------- */
+.form-container {
+  background: #fff;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 5px 15px rgba(250, 50, 200, 0.8);
+}
+.form-title { text-align: center; margin-bottom: 18px; font-weight: bold; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 992px) {
+  .menu-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .menu-grid { grid-template-columns: 1fr; }
+}

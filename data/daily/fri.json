@@ -1,0 +1,7 @@
+{
+ "date": "TODAY",
+ "specials": [
+  {"title": "Veg Biryani", "description": "Biryani with onion raita", "price": 80},
+  {"title": "Gulab Jamun", "description": "2 pcs, served hot", "price": 30}
+ ]
+}

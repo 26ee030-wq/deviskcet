@@ -1,0 +1,7 @@
+{
+ "date": "TODAY",
+ "specials": [
+  {"title": "Poori Masala", "description": "2 poori with potato masala", "price": 45},
+  {"title": "Fruit Salad", "description": "Seasonal fruits with honey", "price": 30}
+ ]
+}

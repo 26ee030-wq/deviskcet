@@ -1,0 +1,7 @@
+{
+ "date": "TODAY",
+ "specials": [
+  {"title": "Paneer Butter Masala Meal", "description": "Paneer curry with 2 chapati", "price": 90},
+  {"title": "Ice Cream", "description": "Vanilla cup", "price": 25}
+ ]
+}

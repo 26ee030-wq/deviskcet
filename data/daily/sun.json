@@ -1,0 +1,7 @@
+{
+ "date": "TODAY",
+ "specials": [
+  {"title": "Special Lunch Thali", "description": "Full thali with payasam", "price": 100},
+  {"title": "Lime Juice", "description": "Fresh lime soda or juice", "price": 20}
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "items": [
+  {"id": 1, "name": "Idli (2 pcs)", "price": 20, "category": "Breakfast", "available": true},
+  {"id": 2, "name": "Masala Dosa", "price": 40, "category": "Breakfast", "available": true},
+  {"id": 3, "name": "Pongal", "price": 35, "category": "Breakfast", "available": true},
+  {"id": 4, "name": "Vada (2 pcs)", "price": 20, "category": "Breakfast", "available": false},
+  {"id": 5, "name": "Veg Meals", "price": 70, "category": "Lunch", "available": true},
+  {"id": 6, "name": "Curd Rice", "price": 35, "category": "Lunch", "available": true},
+  {"id": 7, "name": "Lemon Rice", "price": 40, "category": "Lunch", "available": true},
+  {"id": 8, "name": "Chicken Biryani", "price": 110, "category": "Lunch", "available": true},
+  {"id": 9, "name": "Chapati with Kurma", "price": 50, "category": "Dinner", "available": true},
+  {"id": 10, "name": "Parotta (2 pcs)", "price": 45, "category": "Dinner", "available": true},
+  {"id": 11, "name": "Veg Fried Rice", "price": 70, "category": "Dinner", "available": true},
+  {"id": 12, "name": "Dosa (2 pcs)", "price": 40, "category": "Dinner", "available": false}
+ ]
+}

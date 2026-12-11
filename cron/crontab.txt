@@ -1,0 +1,14 @@
+# EX9 - Cron configuration for the Canteen Digital Menu Board
+# Install with:   crontab cron/crontab.txt     (edit the path first!)
+# Verify with:    crontab -l
+#
+# min hour day month weekday  command
+
+# Update the daily specials every day at 6:00 AM
+0 6 * * * /home/USER/canteen-menu-board/scripts/update_menu.sh
+
+# Price revision batch job: every Monday at 12:00 AM
+0 0 * * 1 /home/USER/canteen-menu-board/scripts/price_revision.sh
+
+# Optional (batch): run later when system load is low
+#   echo "/home/USER/canteen-menu-board/scripts/price_revision.sh" | batch

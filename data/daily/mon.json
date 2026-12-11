@@ -1,0 +1,7 @@
+{
+ "date": "TODAY",
+ "specials": [
+  {"title": "Sambar Rice Combo", "description": "Hot sambar rice with papad and pickle", "price": 55},
+  {"title": "Filter Coffee", "description": "Fresh decoction coffee", "price": 15}
+ ]
+}

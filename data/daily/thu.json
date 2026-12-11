@@ -1,0 +1,7 @@
+{
+ "date": "TODAY",
+ "specials": [
+  {"title": "Mini Tiffin", "description": "Idli, vada and pongal combo", "price": 60},
+  {"title": "Buttermilk", "description": "Spiced buttermilk", "price": 12}
+ ]
+}

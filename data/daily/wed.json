@@ -1,0 +1,7 @@
+{
+ "date": "TODAY",
+ "specials": [
+  {"title": "Veg Pulao", "description": "Aromatic pulao with raita", "price": 65},
+  {"title": "Badam Milk", "description": "Chilled badam milk", "price": 25}
+ ]
+}
