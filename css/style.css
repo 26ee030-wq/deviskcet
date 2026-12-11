@@ -118,3 +118,10 @@ body {
 @media (max-width: 640px) {
   .menu-grid { grid-template-columns: 1fr; }
 }
+.food-item {
+    transition: transform 0.2s ease;
+}
+
+.food-item:hover {
+    transform: translateY(-3px);
+}
