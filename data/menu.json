@@ -11,6 +11,7 @@
   {"id": 9, "name": "Chapati with Kurma", "price": 50, "category": "Dinner", "available": true},
   {"id": 10, "name": "Parotta (2 pcs)", "price": 45, "category": "Dinner", "available": true},
   {"id": 11, "name": "Veg Fried Rice", "price": 70, "category": "Dinner", "available": true},
-  {"id": 12, "name": "Dosa (2 pcs)", "price": 40, "category": "Dinner", "available": false}
+  {"id": 12, "name": "Dosa (2 pcs)", "price": 40, "category": "Dinner", "available": false},
+  {"id": 13, "name": "Paneer Fried Rice", "price": 85, "category": "Dinner", "available": true}
  ]
 }
