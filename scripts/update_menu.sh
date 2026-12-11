@@ -21,3 +21,4 @@ sed -i "s/\"date\": *\"TODAY\"/\"date\": \"$(date +%F)\"/" "$DEST"
 
 echo "$(date '+%F %T') Updated specials from $DAY.json" >> "$LOG"
 echo "Daily menu updated for $(date +%A)."
+# Feature branch: menu update script enhancement
