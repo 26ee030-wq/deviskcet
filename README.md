@@ -83,3 +83,4 @@ merge both, then fix the `<<<<<<<` markers and commit.
 ## Deploy (EX12)
 GitHub repo → **Settings → Pages → Source: Deploy from a branch → main / (root) → Save**.
 URL: `https://<username>.github.io/canteen-menu-board/`
+EX11 - GitHub Pull Request Practice
